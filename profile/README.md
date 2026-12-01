@@ -48,6 +48,12 @@ A、B 都是国内知名的开源输入法。具体版本、测法和逐句结�
 - Shift 切换中英文
 - 学错的词，在它上面按 Shift+Delete 就删掉
 
+### 交流群
+
+QQ 群「星语输入法交流群1」，群号 **1130358110**。bug 和功能建议请提到各仓库的 issues。
+
+<img src="https://raw.githubusercontent.com/nova-ime/.github/main/profile/qq-group.png" width="220" alt="星语输入法交流群1 二维码，群号 1130358110">
+
 ### 仓库
 
 | 仓库 | 内容 |
@@ -55,5 +61,7 @@ A、B 都是国内知名的开源输入法。具体版本、测法和逐句结�
 | [nova-macos](https://github.com/nova-ime/nova-macos) | macOS 版，从鼠须管分叉；输入方案、Lua 脚本和 GPT-2 插件也在这里 |
 | [nova-windows](https://github.com/nova-ime/nova-windows) | Windows 版，从小狼毫分叉 |
 | [nova-model](https://github.com/nova-ime/nova-model) | GPT-2 模型文件，在 Releases 里 |
+| [nova-eval](https://github.com/nova-ime/nova-eval) | 中文整句输入评测集和打分工具，任何输入法都能测 |
+| [nova-update](https://github.com/nova-ime/nova-update) | 更新检查脚本：Nova 不联网，由你或你的 agent 运行 |
 
 基于 [Rime](https://rime.im) 引擎。许可证：GPL-3.0。
